@@ -1,4 +1,4 @@
-# YoPrint CSV Upload System
+# CSV Upload System
 
 A Laravel-based CSV file upload system with background processing, real-time status updates, and UPSERT functionality.
 
@@ -263,4 +263,4 @@ php artisan cache:clear
 
 ## License
 
-This project is part of the YoPrint coding assessment.
+MIT License
